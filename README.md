@@ -1,9 +1,12 @@
-# VirusTotalLab
-Lab notebook for VirusTotal analysis
+# VirusTotal Lab Notebook
 
-This notebook is for:  
+This repository demonstrates my work exploring VirusTotal API in Python:
+- Querying file hashes for malware detection
+- Summarizing scan results in Jupyter Notebook
+
+This notebook can be used as a template for:  
 - Analyzing malware reports using VirusTotal
 - Querying file hashes, domains, and IPs
 - Summarizing detection results
 
-**Note:** The API key is not included for safety. Use your own free VirusTotal key stored in an environment variable.
+**Note:** API keys are not included for security.
